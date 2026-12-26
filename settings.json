@@ -1,0 +1,49 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "lastChangelogVersion": "1.12.0",
+  "defaultProvider": "deepseek",
+  "defaultModel": "deepseek-flash",
+  "defaultThinkingLevel": "high",
+  "modelThinkingLevels": {
+    "deepseek/deepseek-flash": "high",
+    "deepseek/deepseek-v4-pro": "high"
+  },
+  "enabledModels": [
+    "deepseek/deepseek-flash",
+    "deepseek/deepseek-v4-pro"
+  ],
+  "defaultTools": [
+    "+grep",
+    "+find",
+    "+ls"
+  ],
+  "cacheWarming": "off",
+  "notices": {
+    "cacheMisses": true,
+    "compactionCosts": true
+  },
+  "compaction": {
+    "enabled": true,
+    "modelOverrides": {
+      "deepseek/deepseek-flash": {
+        "reserveTokens": 700000,
+        "keepRecentTokens": 40000
+      },
+      "deepseek/deepseek-v4-pro": {
+        "reserveTokens": 700000,
+        "keepRecentTokens": 40000
+      }
+    }
+  },
+  "enableSkillCommands": true,
+  "hideThinkingBlock": false,
+  "terminal": {
+    "showTerminalProgress": true
+  },
+  "packages": [
+    "npm:pi-context-view",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:pi-web-access",
+    "npm:pi-lens"
+  ]
+}

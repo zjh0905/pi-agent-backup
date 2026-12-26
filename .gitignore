@@ -1,0 +1,11 @@
+# 可由 pi 自动重建的运行时，不备份
+install/
+npm/
+bin/
+pi-web-access/
+
+# 密钥，绝不入库
+auth.json
+
+# 杂项
+*.log
